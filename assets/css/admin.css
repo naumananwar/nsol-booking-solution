@@ -1,0 +1,247 @@
+.nsol-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.nsol-stat-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,.1);
+}
+
+.nsol-stat-number {
+    display: block;
+    font-size: 32px;
+    font-weight: 700;
+    color: #1d2327;
+}
+
+.nsol-stat-label {
+    display: block;
+    font-size: 13px;
+    color: #646970;
+    margin-top: 5px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+
+.nsol-stat-pending .nsol-stat-number { color: #ffb900; }
+.nsol-stat-approved .nsol-stat-number { color: #46b450; }
+.nsol-stat-completed .nsol-stat-number { color: #0073aa; }
+.nsol-stat-cancelled .nsol-stat-number { color: #dc3232; }
+.nsol-stat-today .nsol-stat-number { color: #826eb4; }
+.nsol-stat-revenue .nsol-stat-number { color: #46b450; }
+.nsol-stat-paid .nsol-stat-number { color: #0073aa; }
+
+.nsol-status {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    color: #fff;
+}
+
+.nsol-status--pending { background: #ffb900; }
+.nsol-status--approved { background: #46b450; }
+.nsol-status--completed { background: #0073aa; }
+.nsol-status--cancelled { background: #dc3232; }
+.nsol-status--no_show { background: #826eb4; }
+.nsol-status--waiting { background: #c3c4c7; }
+
+.nsol-dashboard-sections {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.nsol-dashboard-section {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+}
+
+.nsol-dashboard-section h2 {
+    margin-top: 0;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.nsol-quick-links {
+    list-style: none;
+    padding: 0;
+}
+
+.nsol-quick-links li {
+    margin-bottom: 10px;
+}
+
+.nsol-quick-links .button {
+    display: block;
+    text-align: center;
+}
+
+.nsol-booking-calendar #nsol-calendar {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    min-height: 400px;
+}
+
+.nsol-cal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.nsol-cal-header h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.nsol-cal-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.nsol-cal-table th {
+    background: #f0f0f1;
+    padding: 8px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 13px;
+    border: 1px solid #dcdcde;
+}
+
+.nsol-cal-table td {
+    border: 1px solid #dcdcde;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.nsol-cal-day {
+    padding: 12px 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background .15s;
+    height: 50px;
+}
+
+.nsol-cal-day:hover {
+    background: #f0f7fc;
+}
+
+.nsol-cal-day.has-events {
+    font-weight: 700;
+    color: #0073aa;
+    text-decoration: underline;
+}
+
+.nsol-cal-day.is-today {
+    background: #e8f4fd;
+    border-color: #0073aa;
+}
+
+.nsol-cal-day.selected {
+    background: #0073aa;
+    color: #fff;
+    font-weight: 700;
+}
+
+.nsol-cal-empty {
+    background: #f8f8f8;
+}
+
+.nsol-cal-events {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f8f8f8;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    min-height: 60px;
+}
+
+.nsol-cal-events h3 {
+    margin: 0 0 10px;
+    font-size: 15px;
+}
+
+.nsol-cal-events-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nsol-cal-events-list li {
+    padding: 6px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.nsol-cal-events-list li:last-child {
+    border-bottom: none;
+}
+
+.nsol-cal-events-list a {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nsol-availability-tabs .nav-tab-wrapper {
+    margin-bottom: 20px;
+}
+
+.nsol-availability-tabs .form-table th {
+    width: 150px;
+}
+
+.nsol-reports-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.nsol-report-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+}
+
+.nsol-report-card h3 {
+    margin-top: 0;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.nsol-tools-section {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 782px) {
+    .nsol-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .nsol-dashboard-sections {
+        grid-template-columns: 1fr;
+    }
+    .nsol-reports-grid {
+        grid-template-columns: 1fr;
+    }
+}
